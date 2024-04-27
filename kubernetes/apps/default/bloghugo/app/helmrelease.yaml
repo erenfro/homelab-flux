@@ -36,7 +36,7 @@ spec:
           main:
             image:
               repository: ghcr.io/erenfro/bloghugo
-              tag: main@sha256:74180390bf3bf8714789fb9362a61a68b4ae84a4556aae1c819f8c279613e2f4
+              tag: main@sha256:27907dbae6c40de93871aeb1a5833f323f715ce32f095ff444870c61981d11a3
               imagePullPolicy: IfNotPresent
             env:
               TZ: ${TIMEZONE}
