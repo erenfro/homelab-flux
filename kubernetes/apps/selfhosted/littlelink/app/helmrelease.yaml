@@ -37,7 +37,7 @@ spec:
           main:
             image:
               repository: ghcr.io/techno-tim/littlelink-server
-              tag: latest@sha256:73f08baed184abef8d1dacdc3413834798aa1ab25112e5c0fb5e631797926bdc
+              tag: latest@sha256:25d5d9cabee1c2169ff6f9c91c3bd5246d6ba6d80c423c4702f628a9cccc6e25
               pullPolicy: Always
             env:
               TZ: "${TIMEZONE}"
