@@ -38,7 +38,7 @@ spec:
           main:
             image:
               repository: docker.io/fallenbagel/jellyseerr
-              tag: 1.7.0
+              tag: 1.9.2
             env:
               TZ: ${TIMEZONE}
               LOG_LEVEL: "info"
