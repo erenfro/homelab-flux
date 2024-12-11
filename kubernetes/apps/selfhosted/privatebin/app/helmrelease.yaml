@@ -58,7 +58,7 @@ spec:
             image:
               #repository: ghcr.io/privatebin/nginx-fpm-alpine
               repository: ghcr.io/privatebin/pdo
-              tag: 1.7.1
+              tag: 1.7.3
             env:
               TZ: "${TIMEZONE}"
               PHP_TZ: "${TIMEZONE}"
