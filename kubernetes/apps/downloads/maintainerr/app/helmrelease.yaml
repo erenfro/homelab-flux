@@ -38,8 +38,8 @@ spec:
         containers:
           main:
             image:
-              repository: ghcr.io/jorenn92/maintainerr
-              tag: 2.0.2
+              repository: ghcr.io/maintainerr/maintainerr
+              tag: 3.33.0
             env:
               TZ: ${TIMEZONE}
             #envFrom:
